@@ -1,3 +1,5 @@
+
+
 <p align="center">
   <a href="https://github.com/davidjerleke/embla-carousel" target="_blank"><img width="70" height="70" src="/assets/embla-logo.svg" alt="Embla Carousel"></a>
 </p>
@@ -21,6 +23,10 @@
     />
   </a>
 </p>
+
+> **⚠️ Archived: This plugin will be removed on January 1, 2027.**
+>
+> Please migrate to the official [Embla Carousel Accessibility plugin](https://www.embla-carousel.com/plugins/accessibility) (`embla-carousel-accessibility`). This package no longer receives updates or fixes.
 
 ## Installation
 
